@@ -1,0 +1,357 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+
+.bg img{
+    width: 100%;
+    
+    filter: brightness(15%);
+   
+   
+   
+}
+.lo img{
+    width: 250px;
+    height: 15vh;
+    position:absolute;
+    top:10px;
+    left: 100px;
+
+    
+}
+#lang{
+    height: 40px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    right: 250px;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: solid 1px white;
+    font-size: large;
+    font-weight: bold;
+
+
+}
+.b1{
+    position: absolute;
+    top: 35px;
+    right: 160px;
+    width: 80px;
+    height: 30px;
+    color: rgb(255, 251, 251);
+    background-color: rgb(228, 18, 18);
+    font-size: large;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.p{
+  
+    position: absolute;
+    left: 30%;
+    top: 40%;
+    color: white;
+    font-size: 30px;
+}
+.em{
+    width: 400px;
+    height: 50px;
+    color: white;
+    background-color: transparent;
+    border-radius: 5px;
+    border: solid 1px gray;
+    font-weight: bold;
+
+
+}
+.b2{
+    position: absolute;
+    bottom: 76px;
+    left: 56.8%;
+    height: 50px;
+    width: 300px;
+    color: rgb(255, 254, 254);
+    font-size: large;
+    background-color: rgb(228, 18, 18);
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+}
+b2:hover{
+    opacity: 10px;
+}
+.container2{
+    height: 30px;
+    width: 100%;
+    color: white;
+    background-color: black;
+}
+.t{
+    position: absolute;
+    left: 20px;
+    
+    
+}
+.mainbox{
+    display: flex;
+    justify-content: space-evenly;
+    height: 50vh;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+.box1{
+    height: 40vh;
+    width: 200px;
+    border: solid 1px white;
+    background-color: aqua;
+    border-radius: 20px;
+    background-image: url(./m1.jpg);
+    background-size:contain;
+    opacity:0.5 ;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.box1:hover{
+    opacity: 1;
+    box-shadow: 0 0 10px black;
+    transform: scale(110%);
+}
+.box2{
+    height: 40vh;
+    width: 200px;
+    border: solid 1px white;
+    background-color: aqua;
+    border-radius: 20px;
+    background-image: url(./m2.jpg);
+    background-size:contain;
+    opacity:0.5 ;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.box2:hover{
+    opacity: 1;
+    box-shadow: 0 0 10px black;
+    transform: scale(110%);
+}
+.box3{
+    height: 40vh;
+    width: 200px;
+    border: solid 1px white;
+    background-color: aqua;
+    border-radius: 20px;
+    background-image: url(m3.jpg);
+    background-size:contain;
+    opacity:0.5 ;
+    transition: all 0.5s;
+    cursor: pointer;
+    
+}
+.box3:hover{
+    opacity: 1;
+    box-shadow: 0 0 10px black;
+    transform: scale(110%);
+}
+.box4{
+    height: 40vh;
+    width: 200px;
+    border: solid 1px white;
+    background-color: aqua;
+    border-radius: 20px;
+    background-image: url(m4.jpg);
+    background-size:contain;
+    opacity:0.5 ;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.box4:hover{
+    opacity: 1;
+    box-shadow: 0 0 10px black;
+    transform: scale(110%);
+}
+.mainbox2{
+    display: flex;
+    justify-content: space-evenly;
+    height: 50vh;
+    width: 100%;
+    background-color: black;
+    color: white;
+
+
+}
+.boxx1{
+    height: 40vh;
+    width: 350px;
+    border: solid 1px white;
+    background-image: linear-gradient(to bottom right, rgb(105, 22, 147), white);
+    border-radius: 20px;
+  
+
+}
+.boxx2{
+    height: 40vh;
+    width: 350px;
+    border: solid 1px white;
+    background-image: linear-gradient(to bottom right, rgb(105, 22, 147), white);
+    border-radius: 20px;
+}
+.boxx3{
+    height: 40vh;
+    width: 350px;
+    border: solid 1px white;
+    background-image: linear-gradient(to bottom right, rgb(105, 22, 147), white);
+    border-radius: 20px;
+    
+}
+.ic3{
+    position: absolute;
+    right: 10%;
+    top: 205%;
+}
+.ic1{
+    position: absolute;
+    right: 73%;
+    top: 205%;
+}
+.ic2{
+    position: absolute;
+    right: 40%;
+    top: 205%;
+}
+.container3{
+    height: 150vh;
+    width: 100%;
+    color: white;
+    background-color: black;
+}
+.butt1{
+
+    height: 10vh;
+    width: 80%;
+    position: absolute;
+    left: 120px;
+    color: white;
+    font-size: larger;
+    background-color: rgb(89, 89, 89);   
+
+}
+.butt1::after{
+    content: '+';
+    font-size: 40px;
+    position: absolute;
+    right: 9px;
+
+}
+.butt1:hover{
+    opacity: 10;
+    background-color: rgb(124, 124, 124);
+}
+.butt2{
+    height: 10vh;
+    width: 80%;
+    position: absolute;
+    left: 120px;
+    color: white;
+    font-size: larger;
+    background-color: rgb(89, 89, 89);
+    
+
+
+}
+.butt2:hover{
+    opacity: 10;
+    background-color: rgb(124, 124, 124);
+}
+.butt3{
+    height: 10vh;
+    width: 80%;
+    position: absolute;
+    left: 120px;
+    color: white;
+    font-size: larger;
+    background-color: rgb(89, 89, 89);
+
+}
+.butt3:hover{
+    opacity: 10;
+    background-color: rgb(124, 124, 124);
+}
+.butt4{
+    height: 10vh;
+    width: 80%;
+    position: absolute;
+    left: 120px;
+    color: white;
+    font-size: larger;
+    background-color: rgb(89, 89, 89);
+
+}
+.butt4:hover{
+    opacity: 10;
+    background-color: rgb(124, 124, 124);
+}
+.butt5{
+    height: 10vh;
+    width: 80%;
+    position: absolute;
+    left: 120px;
+    color: white;
+    font-size: larger;
+    background-color: rgb(89, 89, 89);
+
+}
+.butt5:hover{
+    opacity: 10;
+    background-color: rgb(124, 124, 124);
+}
+.butt6{
+    height: 10vh;
+    width: 80%;
+    position: absolute;
+    left: 120px;
+    color: white;
+    font-size: larger;
+    background-color: rgb(89, 89, 89);
+
+}
+.butt6:hover{
+    opacity: 10;
+    background-color: rgb(124, 124, 124);
+}
+.ha{
+    position: absolute;
+    left: 500px;
+}
+#e{
+    height: 7vh;
+    width: 50%;
+    position: absolute;
+    left: 170px;
+    color: white;
+    font-size: larger;
+    background-color: transparent;
+    border-radius: 10px;
+
+
+}
+.b3{
+    position: relative;
+    left: 62%;
+    height: 50px;
+    width: 300px;
+    color: white;
+    font-size: large;
+    background-color: rgb(228, 18, 18);
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+
+}
+

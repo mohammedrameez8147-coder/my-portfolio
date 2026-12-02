@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([["vendors-dls~web-theme_-953e5"],{GwYh:function(e,o,n){"use strict";var r=n("j/s1");Object.defineProperty(o,"useTheme",{enumerable:!0,get:function(){return r.useTheme}})},ca8O:function(e,o,n){"use strict";var r=n("j/s1");o.useColorMode=function(){return{colorMode:r.useTheme().colorMode}}}}]);
+//# sourceMappingURL=vendors-dls~web-theme_-953e5.7cf02545077d488.js.map

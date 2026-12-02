@@ -1,0 +1,753 @@
+```html
+<!DOCTYPE html>
+<link rel="stylesheet" href="./style2.css">
+
+<html>
+<head>
+    <title>Food Delivery</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            height: 80px;
+            display: flex;
+            align-items: center;
+            padding: 0 60px;
+            border-bottom: 1px solid #eeeeee;
+            box-shadow: 0px 2px 8px #dddddd;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #ff5200;
+            margin-right: 40px;
+        }
+
+        .location {
+            font-size: 15px;
+            color: #555;
+            margin-right: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+        }
+
+        /* MAIN */
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .heading {
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        /* SEARCH */
+
+        .search-box {
+            width: 100%;
+            height: 55px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 0 20px;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+        /* CATEGORY */
+
+        .categories {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 50px;
+            overflow: hidden;
+        }
+
+        .category {
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .category img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .category p {
+            margin-top: 8px;
+            font-weight: bold;
+        }
+
+        /* RESTAURANT GRID */
+
+        .restaurant-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        /* CARD */
+
+        .card {
+            border-radius: 15px;
+            overflow: hidden;
+            background-color: white;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .card-content {
+            padding: 10px 5px;
+        }
+
+        .restaurant-name {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .rating {
+            color: green;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .food-type {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .location-text {
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* FOOTER */
+
+        .footer {
+            margin-top: 70px;
+            background-color: #f5f5f5;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .footer h2 {
+            color: #ff5200;
+            margin-bottom: 10px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1000px) {
+            .restaurant-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 700px) {
+            .restaurant-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .navbar {
+                padding: 0 20px;
+            }
+
+            .nav-links {
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .restaurant-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .location {
+                display: none;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <div class="logo">
+            swiggy
+        </div>
+
+        <div class="location">
+            📍 Bengaluru, Karnataka
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Search</a>
+            <a href="#">Offers</a>
+            <a href="#">Help</a>
+            <a href="#">Cart</a>
+            <a href="#">Sign In</a>
+        </div>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+
+    <div class="container">
+
+        <h1 class="heading">
+            What's on your mind?
+        </h1>
+
+
+        <!-- SEARCH -->
+
+        <input
+            type="text"
+            class="search-box"
+            placeholder="Search for restaurants and food"
+        >
+
+
+        <!-- FOOD CATEGORIES -->
+
+        <div class="categories">
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+                <p>Pizza</p>
+            </div>
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+                <p>Burger</p>
+            </div>
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0">
+                <p>Biryani</p>
+            </div>
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+                <p>North Indian</p>
+            </div>
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7">
+                <p>Dosa</p>
+            </div>
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+                <p>Cakes</p>
+            </div>
+
+        </div>
+
+
+        <!-- RESTAURANTS -->
+
+        <h1 class="heading">
+            Restaurants near you
+        </h1>
+
+
+        <div class="restaurant-grid">
+
+
+            <!-- CARD 1 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Pizza Paradise
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.5
+                    </div>
+
+                    <div class="food-type">
+                        Pizzas, Italian
+                    </div>
+
+                    <div class="location-text">
+                        Koramangala
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Burger House
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.3
+                    </div>
+
+                    <div class="food-type">
+                        Burgers, Fast Food
+                    </div>
+
+                    <div class="location-text">
+                        Indiranagar
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Biryani Palace
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.6
+                    </div>
+
+                    <div class="food-type">
+                        Biryani, Indian
+                    </div>
+
+                    <div class="location-text">
+                        HSR Layout
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 4 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Spice Kitchen
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.2
+                    </div>
+
+                    <div class="food-type">
+                        South Indian
+                    </div>
+
+                    <div class="location-text">
+                        Jayanagar
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 5 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Dosa Corner
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.4
+                    </div>
+
+                    <div class="food-type">
+                        Dosa, South Indian
+                    </div>
+
+                    <div class="location-text">
+                        Basavanagudi
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 6 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Cake World
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.5
+                    </div>
+
+                    <div class="food-type">
+                        Cakes, Desserts
+                    </div>
+
+                    <div class="location-text">
+                        Malleshwaram
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 7 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Delhi Darbar
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.1
+                    </div>
+
+                    <div class="food-type">
+                        North Indian
+                    </div>
+
+                    <div class="location-text">
+                        Rajajinagar
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 8 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Tasty Meals
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.3
+                    </div>
+
+                    <div class="food-type">
+                        Indian, Meals
+                    </div>
+
+                    <div class="location-text">
+                        BTM Layout
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 9 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Food Junction
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.4
+                    </div>
+
+                    <div class="food-type">
+                        Chinese, Indian
+                    </div>
+
+                    <div class="location-text">
+                        MG Road
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 10 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Dessert Point
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.5
+                    </div>
+
+                    <div class="food-type">
+                        Desserts, Ice Cream
+                    </div>
+
+                    <div class="location-text">
+                        Whitefield
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 11 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Urban Kitchen
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.2
+                    </div>
+
+                    <div class="food-type">
+                        Indian, Chinese
+                    </div>
+
+                    <div class="location-text">
+                        Marathahalli
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 12 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Healthy Bites
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.6
+                    </div>
+
+                    <div class="food-type">
+                        Healthy Food
+                    </div>
+
+                    <div class="location-text">
+                        Bellandur
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 13 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1553621042-f6e147245754">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Sushi House
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.3
+                    </div>
+
+                    <div class="food-type">
+                        Japanese, Sushi
+                    </div>
+
+                    <div class="location-text">
+                        Koramangala
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 14 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Taco Town
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.2
+                    </div>
+
+                    <div class="food-type">
+                        Mexican, Fast Food
+                    </div>
+
+                    <div class="location-text">
+                        Indiranagar
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 15 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187">
+
+                <div class="card-content">
+
+                    <div class="restaurant-name">
+                        Sweet Treats
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.4
+                    </div>
+
+                    <div class="food-type">
+                        Desserts, Cakes
+                    </div>
+
+                    <div class="location-text">
+                        Yelahanka
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+
+        <h2>Food Delivery</h2>
+
+        <p>Order your favourite food from nearby restaurants.</p>
+
+    </div>
+
+</body>
+</html>
+```
